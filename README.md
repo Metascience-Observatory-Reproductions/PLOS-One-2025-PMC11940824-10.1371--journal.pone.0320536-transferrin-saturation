@@ -86,7 +86,7 @@ First and last cells of each block and every cell that differs, built from `comp
 
 - **Six cells.** Rows 101, 134, 146 and 151 lie inside block 2. Their published values are 0.1, 0.01, 0.01 and 0.01 lower than the draws at those positions, and the other 57 cells of the block reproduce. Rows 155 and 156 follow block 2: draws 2391 and 2392 give 0.1520... and 0.2014..., which are not the published values, but the published values are rows 119 and 120 shifted by -0.01 and +0.04. This documents the arithmetic. It does not show how or why the values changed.
 - **Order and ranges.** Block 2 (range up to 0.35) precedes block 1 (range up to 0.30) in the stream, while block 1 fills the earlier rows. The screen matched no other column to draws 0-2329 or 2391-2481.
-- **Other columns.** The screen tested 229 sequences of the sheet against 26,489 streams (`screen/run_meta.json`) and filed only this column. This does not exclude a generator or transformation that the index does not cover.
+- **Other columns.** The screen tested 229 sequences of the sheet against 26,489 streams (the screen's run record) and filed only this column. This does not exclude a generator or transformation that the index does not cover.
 
 ## Open checks
 
@@ -158,7 +158,6 @@ cover the rest of the reproduction.
 | `replay.R` | the same recipe in base R |
 | `checks.py` | the supporting observations above |
 | `compare.csv` | published, generated and diff for every cell of the column |
-| `screen/run_meta.json` | the detector's run record for this paper (inputs, index size, finding count) |
 | `requirements.txt` | `numpy`, `scipy` |
 | `sources/` | the downloaded workbook; not committed |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
