@@ -13,6 +13,10 @@ Liu J., Zhou K., Meng C., et al. "Roxadustat effectiveness versus ESAs in perito
 [doi:10.1371/journal.pone.0320536](https://doi.org/10.1371/journal.pone.0320536) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC11940824).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 S1 Data (`pone.0320536.s003.xlsx`) is captioned "Study data." The Data Availability statement says "All relevant data are within the manuscript and its Supporting Information files."
@@ -170,7 +174,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding statement). "This study was supported by funding from the Science and technology development fund of Affiliated Hospital of Xuzhou Medical University (XYFY202332); Xuzhou science and technology project (KC23212)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
